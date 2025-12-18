@@ -92,5 +92,5 @@ File `train.py` chứa mã nguồn để huấn luyện (fine-tune) model LoRA.
 
 *   **Dataset**: [MMLab UIT Dataset](https://mmlab.uit.edu.vn/dataset/2023/09/25/datasets)
 *   **GVHD**: TS. Lê Hoàng Hiệp
-*   **SVTH**: Nguyễn Hoàng Nhật Tân
+*   **SVTH**: Nguyễn Hoàng Nhật Tân - MSSV: 22050101
 
